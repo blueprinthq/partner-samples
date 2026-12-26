@@ -1,4 +1,4 @@
-ARG BASE_IMG_REPO=node:24.18.0-alpine
+ARG BASE_IMG_REPO=node:24.24.0-alpine
 
 FROM ${BASE_IMG_REPO} AS base
 
